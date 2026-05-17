@@ -1,35 +1,229 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Footer</title>
 
-  <body>
-    <footer>
-      <div class="content">
-        <div class="top">
-          <div class="logo-details">
-            <span class="logo_name">company</span>
-          </div>
-          <div class="media-icons">
-            <!-- your code here -->
-          </div>
-        </div>
-        <div class="link-boxes">
-          <!-- your code here -->
-        </div>
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #111;
+      color: white;
+    }
+
+    footer {
+      background-color: #000;
+      padding: 50px 8%;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 50px;
+    }
+
+    .logo {
+      font-size: 48px;
+      font-weight: 300;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .media-icons {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .facebook {
+      background-color: #3b5998;
+    }
+
+    .twitter {
+      background-color: #1da1f2;
+    }
+
+    .instagram {
+      background-color: #e1306c;
+    }
+
+    .linkedin {
+      background-color: #0077b5;
+    }
+
+    .youtube {
+      background-color: #ff0000;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-section {
+      min-width: 180px;
+    }
+
+    .footer-section h3 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      position: relative;
+    }
+
+    .footer-section h3::after {
+      content: "";
+      display: block;
+      width: 45px;
+      height: 2px;
+      background-color: white;
+      margin-top: 5px;
+    }
+
+    .footer-section a,
+    .footer-section p {
+      display: block;
+      color: #ccc;
+      text-decoration: none;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .footer-section a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      margin-top: 50px;
+      background-color: #222633;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #ccc;
+      font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+      .footer-top,
+      .footer-content,
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+      }
+
+      .logo {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <footer>
+
+    <!-- Top Section -->
+    <div class="footer-top">
+      <div class="logo">company</div>
+
+      <div class="social-icons">
+        <a href="https://facebook.com" class="media-icons facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://twitter.com" class="media-icons twitter">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+
+        <a href="https://instagram.com" class="media-icons instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://linkedin.com" class="media-icons linkedin">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://youtube.com" class="media-icons youtube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
       </div>
-      <div class="bottom-details">
-        <!-- your code here -->
+    </div>
+
+    <!-- Footer Content -->
+    <div class="footer-content">
+
+      <!-- Links -->
+      <div class="footer-section">
+        <h3>Links</h3>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Get Started</a>
       </div>
-    </footer>
-  </body>
+
+      <!-- Services -->
+      <div class="footer-section">
+        <h3>Services</h3>
+        <a href="#">App Design</a>
+        <a href="#">Web Design</a>
+        <a href="#">Logo Design</a>
+        <a href="#">Banner Design</a>
+      </div>
+
+      <!-- Other Services -->
+      <div class="footer-section">
+        <h3>Other services</h3>
+        <a href="#">SEO</a>
+        <a href="#">Content Marketing</a>
+        <a href="#">Prints</a>
+        <a href="#">Social Media</a>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>+91 8879887262</p>
+        <p>+91 8879887262</p>
+        <a href="mailto:contact@company.com">
+          contact@company.com
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Bottom Footer -->
+  <div class="footer-bottom">
+    <p>Copyright © 2021 company.</p>
+    <p>Privacy policy</p>
+  </div>
+
+</body>
 </html>
